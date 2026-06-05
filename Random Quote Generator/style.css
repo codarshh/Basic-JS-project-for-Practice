@@ -1,0 +1,33 @@
+body{
+    background-color: #101010;
+    color: #f0f8ff;
+    font-family: 'Segoe UI', Tahoma;
+}
+
+.quote{
+    background-color: bisque;
+    color: maroon;
+    text-align: center;
+    height: 90px;
+    width: 700px;
+    padding: 17px;
+    margin: auto;
+    margin-top: 200px;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+}
+button{
+    width: fit-content;
+    padding: 15px;
+    margin-left: 670px;
+    margin-top: 40px;
+    background-color: #da9b9b;
+    border: none;
+    border-radius: 40px;
+    color: #700505;
+    font-weight: bolder;
+    cursor: pointer;
+    font-size: large;
+
+}
